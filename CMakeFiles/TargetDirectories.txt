@@ -1,0 +1,4 @@
+C:/Users/namir/Documents/Visual Studio 18/Projects/Research project/versions/1 - CLI/ball_plate_pid_sim_V0-1/build/CMakeFiles/BallPlatePID.dir
+C:/Users/namir/Documents/Visual Studio 18/Projects/Research project/versions/1 - CLI/ball_plate_pid_sim_V0-1/build/CMakeFiles/INSTALL.dir
+C:/Users/namir/Documents/Visual Studio 18/Projects/Research project/versions/1 - CLI/ball_plate_pid_sim_V0-1/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/namir/Documents/Visual Studio 18/Projects/Research project/versions/1 - CLI/ball_plate_pid_sim_V0-1/build/CMakeFiles/ZERO_CHECK.dir

@@ -1,0 +1,10 @@
+^C:\USERS\NAMIR\DOCUMENTS\VISUAL STUDIO 18\PROJECTS\RESEARCH PROJECT\VERSIONS\1 - CLI\BALL_PLATE_PID_SIM_V0-1\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\Microsoft Visual Studio\18\Insiders\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SC:/Users/namir/Documents/Visual Studio 18/Projects/Research project/versions/1 - CLI/ball_plate_pid_sim_V0-1" "-BC:/Users/namir/Documents/Visual Studio 18/Projects/Research project/versions/1 - CLI/ball_plate_pid_sim_V0-1/build" --check-stamp-file "C:/Users/namir/Documents/Visual Studio 18/Projects/Research project/versions/1 - CLI/ball_plate_pid_sim_V0-1/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
